@@ -5,18 +5,18 @@ we use the AuthSCH which is built OAuth2
 Show profile page:
 - list of all attributes where the privacy is public
 
-Grpup membership:
+Group membership:
 - list of all groups where member
 
 ## Profile settings
 Editable attributes (* is required):
-- First name*
-- Last name*
+- First name *
+- Last name *
 - Nickname
 - Gender
 - Date of birth
 - Home address
-- Email*
+- Email *
 - Phone Number
 - Webpage
 - Dormitory
@@ -34,7 +34,7 @@ Privacy settings for:
 - Room number
 
 ## Search
-we search in these with or conditions:
+we search in these with OR conditions:
 - full name
 - nickname
 - email
