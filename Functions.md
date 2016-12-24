@@ -1,22 +1,22 @@
 ## Authentication
-we use the AuthSCH which is built OAuth2
+We use the AuthSCH (<https://auth.sch.bme.hu>) for authentication which is built on OAuth2.
 
 ## Profile page
 Show profile page:
-- list of all attributes where the privacy is public
+- list all attributes where privacy is public
 
 Group membership:
-- list of all groups where member
+- list all the groups which user is member
 
 ## Profile settings
 Editable attributes (* is required):
-- First name *
-- Last name *
+- First name * (from AuthSCH)
+- Last name * (from AuthSCH)
 - Nickname
-- Gender
+- Gender (from AuthSCH)
 - Date of birth
-- Home address
-- Email *
+- Home address 
+- Email * (from AuthSCH)
 - Phone Number
 - Webpage
 - Dormitory
@@ -34,7 +34,7 @@ Privacy settings for:
 - Room number
 
 ## Search
-we search in these with OR conditions:
+We search in the following attributes with OR conditions:
 - full name
 - nickname
 - email
